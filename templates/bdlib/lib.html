@@ -1,0 +1,27 @@
+{% extends 'bdlib/layout.html' %}
+
+{% block title %}
+     О нас
+{% endblock %}
+
+{% block content %}
+<h3>Книги доступные к выдаче:</h3>
+<table>
+    <thead>
+        <tr class="tablica">
+            <th>Книга</th>
+            <th>Автор</th>
+            <th>Кол-во</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for el in lib %}
+        <tr>
+            <td>{{ el.title }}</td>
+            <td>{{ el.author }}</td>
+            <td>{{ el.quantity }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}
